@@ -1,0 +1,81 @@
+/* Container */
+.container {
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  text-align: center;
+}
+
+h1 {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* Add task */
+.add-task {
+  margin-bottom: 20px;
+}
+
+.add-task input {
+  width: 70%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.add-task button {
+  padding: 8px 12px;
+  border: none;
+  background-color: #4caf50;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Todo list */
+.todo-list {
+  text-align: left;
+}
+
+.todo-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 10px;
+  margin-bottom: 8px;
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+
+.todo-item span {
+  font-size: 14px;
+}
+
+/* Buttons */
+.actions button {
+  margin-left: 5px;
+  padding: 5px 8px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.actions button.delete {
+  background-color: #f44336;
+  color: white;
+}
+
+.actions button:not(.delete) {
+  background-color: #2196f3;
+  color: white;
+}
+
+p {
+  text-align: center;
+  color: #666;
+  font-size: 14px;
+}
